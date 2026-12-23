@@ -1,4 +1,4 @@
-# 🎮 Sybath
+# 🎮 Sybath - Multiplayer Online RPG/STRATEGY
 
 **Public Preview — Limited Functionality with broken and outdated code - a lot of missing features like BattleEngine, new UI, new DB architecture, Agents settings, new Plop.JS settings, entire new workflow**
 
