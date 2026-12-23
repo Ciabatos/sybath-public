@@ -1,6 +1,6 @@
 # 🎮 Sybath
 
-**Public Preview — Limited Functionality**
+**Public Preview — Limited Functionality with broken and outdated code - a lot of missing features like BattleEngine, new UI, new DB architecture, Agents settings, new Plop.JS settings, entire new workflow**
 
 This repository provides a limited public preview of Sybath. Some features have been removed, and the current development version is significantly ahead of what is available here.
 
